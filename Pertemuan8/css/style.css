@@ -1,0 +1,83 @@
+:root {
+  --c: #00796b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f6f4;
+  color: #263238;
+}
+
+header,
+footer {
+  background: var(--c);
+  color: #fff;
+  text-align: center;
+  padding: 16px;
+}
+
+.box {
+  width: 92%;
+  max-width: 600px;
+  margin: 24px auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #0002;
+}
+
+label,
+legend {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccd;
+  border-radius: 6px;
+  font: inherit;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+}
+
+.pilih {
+  display: inline-block;
+  margin-right: 14px;
+  font-weight: normal;
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+button {
+  margin-top: 18px;
+  padding: 11px 22px;
+  background: var(--c);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+h3 {
+  color: var(--c);
+  border-bottom: 2px solid #b2dfdb;
+  padding-bottom: 6px;
+  margin-top: 26px;
+}

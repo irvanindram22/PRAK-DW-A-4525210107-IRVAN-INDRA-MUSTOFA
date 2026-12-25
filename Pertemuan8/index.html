@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daftar Relawan | Sahabat Satwa</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- header -->
+    <header>
+      <h1>Sahabat Satwa</h1>
+      <p>Setiap makhluk layak mendapat rumah yang aman.</p>
+    </header>
+
+    <!-- main -->
+    <main class="box">
+      <h2>Formulir Pendaftaran Relawan</h2>
+      <p>Tanda * wajib diisi.</p>
+
+      <!-- form -->
+      <form action="#" method="post">
+        <h3>01. Informasi pribadi</h3>
+
+        <!-- Nama lengkap -->
+        <div class="form-group">
+          <label for="nama">Nama lengkap *</label>
+          <input
+            id="nama"
+            name="nama"
+            type="text"
+            minlength="3"
+            maxlength="80"
+            required
+          />
+        </div>
+
+        <!-- Nomor telepon -->
+        <div class="form-group">
+          <label for="telepon">Nomor telepon *</label>
+          <input
+            id="telepon"
+            name="telepon"
+            type="tel"
+            pattern="08[0-9]{8,11}"
+            title="Diawali 08, total 10-13 digit"
+            placeholder="081234567890"
+            required
+          />
+        </div>
+
+        <!-- Domisili -->
+        <div class="form-group">
+          <label for="domisili">Domisili *</label>
+          <select id="domisili" name="domisili" required>
+            <option value="" selected disabled>Pilih domisili *</option>
+            <option value="DKI Jakarta">DKI Jakarta</option>
+            <option value="Bogor">Bogor</option>
+            <option value="Depok">Depok</option>
+            <option value="Tangerang">Tangerang</option>
+            <option value="Bekasi">Bekasi</option>
+            <option value="Luar Jabodetabek">Luar Jabodetabek</option>
+          </select>
+        </div>
+
+        <h3>02. Kontribusi</h3>
+
+        <!-- Divisi relawan -->
+        <fieldset class="form-group">
+          <legend>Divisi relawan *</legend>
+          <label class="pilih">
+            <input type="radio" name="divisi" value="Perawatan" required />
+            Perawatan
+          </label>
+          <label class="pilih">
+            <input type="radio" name="divisi" value="Adopsi" required />
+            Adopsi
+          </label>
+          <label class="pilih">
+            <input type="radio" name="divisi" value="Penyelamatan" required />
+            Penyelamatan
+          </label>
+        </fieldset>
+
+        <!-- Keahlian (opsional) -->
+        <fieldset class="form-group">
+          <legend>Keahlian (opsional)</legend>
+          <label class="pilih">
+            <input type="checkbox" name="keahlian[]" value="Fotografi" />
+            Fotografi
+          </label>
+          <label class="pilih">
+            <input type="checkbox" name="keahlian[]" value="Pertolongan pertama" />
+            Pertolongan pertama
+          </label>
+          <label class="pilih">
+            <input type="checkbox" name="keahlian[]" value="Edukasi" />
+            Edukasi
+          </label>
+          <label class="pilih">
+            <input type="checkbox" name="keahlian[]" value="Desain grafis" />
+            Desain grafis
+          </label>
+        </fieldset>
+        <h3>03. Motivasi</h3>
+
+        <!-- Motivasi -->
+        <div class="form-group">
+          <label for="motivasi">Motivasi *</label>
+          <textarea
+            id="motivasi"
+            name="motivasi"
+            rows="5"
+            minlength="20"
+            maxlength="500"
+            placeholder="20 sampai 500 karakter"
+            required
+          ></textarea>
+        </div>
+
+        <label class="pilih">
+          <input type="checkbox" name="setuju" required />
+          Saya menyetujui komitmen relawan *
+        </label>
+        <div>
+          <button type="submit">Kirim Pendaftaran</button>
+          <button type="reset">Reset Form</button>
+        </div>
+      </form>
+    </main>
+
+    <!-- footer -->
+    <footer>© 2026 Sahabat Satwa</footer>
+  </body>
+</html>

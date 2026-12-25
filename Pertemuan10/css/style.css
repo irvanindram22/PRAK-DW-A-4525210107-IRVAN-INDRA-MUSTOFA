@@ -1,0 +1,188 @@
+/* Warna brand */
+:root {
+  --roti: #a0522d;
+  --tua: #4e342e;
+  --krim: #fff8ee;
+  --garis: #eeddc8;
+}
+/* Dasar */
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--krim);
+  color: var(--tua);
+  font-family: "DM Sans", sans-serif;
+}
+h1,
+h2,
+h3 {
+  font-family: Fraunces, serif;
+}
+h1 {
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+}
+em {
+  color: var(--roti);
+}
+section[id] {
+  scroll-margin-top: 70px;
+}
+/* Navbar */
+.navbar {
+  background: var(--krim);
+  border-bottom: 1px solid var(--garis);
+}
+.navbar-brand {
+  font-family: Fraunces, serif;
+  font-weight: 700;
+}
+.dot {
+  color: var(--roti);
+}
+/* Tombol */
+.btn-roti,
+.btn-outline-roti {
+  border: 2px solid var(--roti);
+  border-radius: 50px;
+}
+.btn-roti {
+  background: var(--roti);
+  color: #fff;
+}
+.btn-roti:hover,
+.btn-outline-roti:hover {
+  background: var(--tua);
+  border-color: var(--tua);
+  color: #fff;
+}
+.btn-link {
+  color: var(--roti);
+}
+/* Hero */
+.hero {
+  padding: 80px 0;
+}
+.eyebrow {
+  color: var(--roti);
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+.hero-meta {
+  display: flex;
+  gap: 32px;
+  margin-top: 40px;
+}
+.hero-meta strong {
+  display: block;
+  font-size: 1.4rem;
+}
+.hero-art {
+  position: relative;
+  height: 420px;
+  display: grid;
+  place-items: center;
+  font-size: 11rem;
+  background: linear-gradient(145deg, #ffd8a8, #e8a87c);
+  border-radius: 200px 200px 24px 24px;
+}
+.hero-label {
+  position: absolute;
+  bottom: 24px;
+  left: -16px;
+  background: #fff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 1rem;
+  box-shadow: 0 8px 24px #0002;
+}
+/* Promo */
+.promo {
+  background: var(--roti);
+  color: #fff;
+  padding-right: 3rem;
+  border-radius: 16px;
+}
+/* Produk */
+.section {
+  padding: 80px 0;
+}
+.product-card {
+  background: #fff;
+  border: 1px solid var(--garis);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+.product-card:hover {
+  transform: translateY(-6px);
+}
+.product-image {
+  position: relative;
+  height: 200px;
+  display: grid;
+  place-items: center;
+  font-size: 6rem;
+}
+.bg-1 {
+  background: #f6d5b3;
+}
+.bg-2 {
+  background: #ffe7a8;
+}
+.bg-3 {
+  background: #d9ead3;
+}
+.product-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: #fff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.category {
+  color: var(--roti);
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+/* Cerita, kontak, footer */
+.story {
+  background: #f3e3cf;
+}
+.story-art {
+  font-size: 9rem;
+  text-align: center;
+}
+.contact-card {
+  background: #fff;
+  padding: 28px;
+  border-radius: 20px;
+  border: 1px solid var(--garis);
+}
+footer {
+  background: var(--tua);
+  color: #fff;
+  padding: 32px 0;
+}
+/* Responsif */
+@media (max-width: 576px) {
+  .hero,
+  .section {
+    padding: 48px 0;
+  }
+  .hero-art {
+    height: 300px;
+    font-size: 7rem;
+  }
+  .hero-label {
+    left: 12px;
+  }
+  .hero-meta {
+    gap: 16px;
+  }
+}

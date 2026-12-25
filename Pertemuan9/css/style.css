@@ -1,0 +1,28 @@
+body {
+  background: #f4f2fb;
+}
+
+header {
+  background: #4527a0;
+}
+
+.side {
+  background: #311b92;
+  min-height: 80vh;
+}
+
+.side a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px;
+}
+
+.card {
+  border: 0;
+  box-shadow: 0 2px 10px #0001;
+}
+
+.stat {
+  border-top: 4px solid #7e57c2;
+}
